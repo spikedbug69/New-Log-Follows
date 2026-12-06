@@ -1,43 +1,72 @@
-# Day 2 — Date : 25/09/26
 
-## Reflections
-this day was a hectic day due to many personal problems. I'm writing this report on sunday the 27th due to not writing this then. So what happened was that on this day I had a lecture to take in anaother college where they'll pay me a certain amount for taking a hands-on lecture. But i was not able to take that due to a few issues which are 
-1. I had a seminar planned  in the same day
-2. I'm not sure what to take for them
+# Day 7 — Date : 30/09/26
 
-Now the problem is not that I'm not confident or I was scared but was something many people might consider an excuse. So the problem is that I'm not sure I'll give them justice what i take. The college Iwas going to take a class in Cybersecurity was not an engineering class it was an art and science college. So idk if i should take class on concepts that may go over their head no offence to anyone 
-I'm sure this is neither the platform nor the space to share this just wrote this cuz the readme was empty.
-And my seminar didnt go through bcz lack of audience. which is the reason i was tired
+## What Happened
+Write whatever context is relevant to the day.
+This can include:
+- Personal circumstances affecting the session
+- Why the session was short or long
+- What you were planning to do
+- What changed during the day
+- Anything worth remembering later
+---
 
 ## Objective
-watch vdo on walnut (hacksmarter) and perform task<br>
-Platform: HackSmarter<br>
-Difficulty: Easy<br>
-OS: Linux<br>
-Flags: 2/2 (User and Root)<br>
-Focus Areas: SMB, LDAP, NFS enumeration, and privilege escalation
+What did I intend to do today?
+---
 
 ## What I Did
-So this day i had no time and was tired as mentioned above so didnt do much just tried to not break my streak so jumped into the platform called hacksmarter and then did some scans and watched the vdo . the link to the video is given below
-
-So the video is from a cretater called  pr0tag0nist and uploaded on 24th september and the video of 1hr 5mins length
-
-[we started hacking a Walnut - very strange....](https://www.youtube.com/live/bSrKGYqF8cw?si=v8IcpIa81cS8vz4Q)
-
-I was really sleepy so only did a nmap scan and few details after that as shown in the vdo thoucg only the scan report is given ill surely find the flag and show the rport in the future days
+Describe what actually happened.
+Include:
+- Commands
+- Experiments
+- Labs
+- Things you tried
+- Things that worked
+- Things that didn't work
+- Links to useful resources
+---
 
 ## What I Learned
-Nothing much just how the ussual exploit works
+What did I actually learn or reinforce today?
+This can be something completely new or simply a better understanding of something you already knew.
+---
 
 ## Tools Used
-just nmap nxc etc 
+- Nmap
+- Nxc
+- Burp Suite
+---
 
 ## Challenges
-As mentioned countless times i was tired 
-## PoC
-the txt file is given 
+What got in the way?
+This can include:
+- Technical problems
+- Lack of time
+- Lack of understanding
+- Failed approaches
+- External circumstances
+
+---
+
+## Proof of Concept
+Screenshots, scan results, code, files, commands, reports, etc.
+---
+
+## Resources
+- [Resource name](link)
+- [Resource name](link)
+---
 
 ## Metrics
-time: 1hr vdo task 20-30 mins
-progress : incomplete
+- **Time spent:** XX minutes
+- **Task:** Complete / Attempted
+- **Learning:** <what was learned>
+- **Proof:** <file/link>
+- **Status:** ✅ Complete / ⚠️ Incomplete / ❌ Missed
 
+## Fututre tasks
+- this is for occassions whaer you plan to do a certain task for the next day
+- may be project work
+- research 
+- learning

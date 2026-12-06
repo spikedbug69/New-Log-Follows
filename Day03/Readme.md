@@ -1,19 +1,72 @@
-# Day 3 — Date : 26th september
 
-## Intro
-So Today i had work to do in the Devops part of my project in vulnerablity scanner. this is group project of mine where I'm 1/3 of the people leading the project and is reponscible for the contributions in the areas which are vulnerablity reaserch , DevOps and Infrastruture and also security abuse prevention team 
+# Day 7 — Date : 30/09/26
+
+## What Happened
+Write whatever context is relevant to the day.
+This can include:
+- Personal circumstances affecting the session
+- Why the session was short or long
+- What you were planning to do
+- What changed during the day
+- Anything worth remembering later
+---
+
+## Objective
+What did I intend to do today?
+---
 
 ## What I Did
-So after my work in that section i thought of analyzing the vulnerablities in this with a tool in docker i found and it gave me something that was intersting. So I found 96 vulnerablities in it whic was alot 
+Describe what actually happened.
+Include:
+- Commands
+- Experiments
+- Labs
+- Things you tried
+- Things that worked
+- Things that didn't work
+- Links to useful resources
+---
 
 ## What I Learned
-So what i learned was to use this intersting tool called scout which scans the conatiners inside docker and gives out the deatils about these vulnerablities
+What did I actually learn or reinforce today?
+This can be something completely new or simply a better understanding of something you already knew.
+---
 
-## Challenges 
-Now there was not much challenge in it the vulnerablities are still not solved yet in the docker whic 
+## Tools Used
+- Nmap
+- Nxc
+- Burp Suite
+---
 
-## Proof of Concept : 
-the file which is attached attached to this is the full report i got from using the scout tool
+## Challenges
+What got in the way?
+This can include:
+- Technical problems
+- Lack of time
+- Lack of understanding
+- Failed approaches
+- External circumstances
+
+---
+
+## Proof of Concept
+Screenshots, scan results, code, files, commands, reports, etc.
+---
+
+## Resources
+- [Resource name](link)
+- [Resource name](link)
+---
+
+## Metrics
+- **Time spent:** XX minutes
+- **Task:** Complete / Attempted
+- **Learning:** <what was learned>
+- **Proof:** <file/link>
+- **Status:** ✅ Complete / ⚠️ Incomplete / ❌ Missed
 
 ## Fututre tasks
-finally the mr robot.ova file was downladed it was delayed due to network issues so tomorow will be doing that
+- this is for occassions whaer you plan to do a certain task for the next day
+- may be project work
+- research 
+- learning

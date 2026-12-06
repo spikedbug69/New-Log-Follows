@@ -1,15 +1,72 @@
-# Day 1
-## Date 24th September 2026
-**So today i started doing this daily challenge I'm thinking of doing a virtal Machine an OVA File present in the VulnHub Platform***
 
-**Task 1: Mr-Robot: 1** <br> **Date Release: 28 Jun 2016** <br> **Author: Leon Johnson**<br><br>
-**Description:**<br>Based on the show, Mr. Robot.<br>
-This VM has three keys hidden in different locations. Your goal is to find all three. Each key is progressively difficult to find.<br>
-The VM isn't too difficult. There isn't any advanced exploitation or reverse engineering. The level is considered beginner-intermediate. <br>
+# Day 7 — Date : 30/09/26
 
-![alt text](image.png)
-***As shown the file is still not installed yet even though it's just 700+MB*** 
+## What Happened
+Write whatever context is relevant to the day.
+This can include:
+- Personal circumstances affecting the session
+- Why the session was short or long
+- What you were planning to do
+- What changed during the day
+- Anything worth remembering later
+---
 
-**So unfortunaterly the dowloading of the lab was unsuccesful so didnt do the above lab instead did something below** <br>
-I think of reseaching learning about new attacks that happened instead 
+## Objective
+What did I intend to do today?
+---
 
+## What I Did
+Describe what actually happened.
+Include:
+- Commands
+- Experiments
+- Labs
+- Things you tried
+- Things that worked
+- Things that didn't work
+- Links to useful resources
+---
+
+## What I Learned
+What did I actually learn or reinforce today?
+This can be something completely new or simply a better understanding of something you already knew.
+---
+
+## Tools Used
+- Nmap
+- Nxc
+- Burp Suite
+---
+
+## Challenges
+What got in the way?
+This can include:
+- Technical problems
+- Lack of time
+- Lack of understanding
+- Failed approaches
+- External circumstances
+
+---
+
+## Proof of Concept
+Screenshots, scan results, code, files, commands, reports, etc.
+---
+
+## Resources
+- [Resource name](link)
+- [Resource name](link)
+---
+
+## Metrics
+- **Time spent:** XX minutes
+- **Task:** Complete / Attempted
+- **Learning:** <what was learned>
+- **Proof:** <file/link>
+- **Status:** ✅ Complete / ⚠️ Incomplete / ❌ Missed
+
+## Fututre tasks
+- this is for occassions whaer you plan to do a certain task for the next day
+- may be project work
+- research 
+- learning
