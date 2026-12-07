@@ -1,102 +1,89 @@
-# Professional Journal Template
+# Day [N] — YYYY-MM-DD (Weekday)
 
-## How to use this journal
+**Energy:** 😴 Low / 😐 Medium / ⚡ High  
+**Time invested:** X h Y min  
+**Focus area:** (e.g. web app testing, networking, OS internals, algorithms, crypto)  
+**Tags:** `#recon` `#web` `#linux` `#python` `#theory`
 
-This journal records what you do, what you learn and how you grow at work, in about 10 minutes a day. Copy the daily and weekly sections as many times as you need.
+---
 
-1. Fill in the journal details and goals once, at the start.
-2. Write a short daily entry at the end of each working day.
-3. Reflect once a week, then review monthly or at the end of your term.
+## 1. Plan for the Day
+- [ ] Goal 1
+- [ ] Goal 2
+- [ ] Goal 3
 
-Keep entries factual and specific: name the task, the result and the lesson. Do not record confidential company data.
+## 2. What Actually Happened
+A short, honest account of the day in plain prose. What did I do, in what order, and how did it go compared to the plan?
 
-## Journal details
+## 3. Personal Context
+Anything outside the work that affected the day: sleep, workload, distractions, mood, interruptions. (Skip if nothing to note.)
 
-| Field | Entry |
-| --- | --- |
-| Name |  |
-| Position / role |  |
-| Organisation / department |  |
-| Supervisor / mentor |  |
-| Period covered | From ____ to ____ |
-| Working hours / location |  |
+---
 
-## Goals for this period
+## 4. Technical Work
 
-List three to five goals. Make each one specific and measurable.
+### Study / Reading
+| Resource | Section / Chapter | Key takeaway |
+|----------|-------------------|--------------|
+|          |                   |              |
 
-| # | Goal | How I will measure it | Target date |
-| --- | --- | --- | --- |
-| 1 |  |  |  |
-| 2 |  |  |  |
-| 3 |  |  |  |
-| 4 |  |  |  |
+### Hands-On Lab / Practice
+- **Platform / environment:** (HTB, TryHackMe, VulnHub, home lab, CTF, etc.)
+- **Target / scope:** (machine name, IP range, app) — *authorized or my own lab only*
+- **Objective:**
+- **Tools used:** `nmap`, `burp`, `gobuster`, ...
 
-## Daily entry
+**Methodology**
+1. Recon / enumeration:
+2. Analysis / vulnerability identification:
+3. Exploitation / validation:
+4. Post-exploitation / notes:
 
-Copy this block for each working day.
+**Key commands**
+```bash
+# command here — and why I ran it
+```
 
-| Field | Entry |
-| --- | --- |
-| Date / day |  |
-| Hours worked |  |
-| Tasks completed |  |
-| Key outcomes or deliverables |  |
-| New things I learned |  |
-| Challenges faced and how I handled them |  |
-| Questions to ask my supervisor |  |
-| Priorities for tomorrow |  |
-| Mood / energy (1 to 5) |  |
+**Findings**
+| Finding | Severity | Evidence / Notes |
+|---------|----------|------------------|
+|         |          |                  |
 
-## Weekly reflection
+### Code / Scripting / CS Fundamentals
+- What I built, read, or solved (algorithm, script, automation, data structure, OS or network concept):
+- Link to code / commit:
 
-Complete this at the end of each week. Answer in two or three sentences each.
+---
 
-- **Week / dates:**
-- **Biggest achievement:**
-- **Biggest challenge:**
-- **What I would do differently:**
-- **Progress against my goals:**
-- **Skills I used or built:**
-- **Support or resources I need:**
-- **Focus for next week:**
+## 5. Struggles & Failures
+- What didn't work?
+- Where did I get stuck, and for how long?
+- What did I try before looking at hints or writeups?
 
-## Skills and learning tracker
+## 6. What I Learned
+- **New concept:**
+- **New tool / command / technique:**
+- **A mistake I won't repeat:**
 
-Rate yourself from 1 (beginner) to 5 (confident) and update the ratings monthly.
+## 7. Questions & Gaps
+- Things I don't understand yet:
+- Topics to research further:
 
-| Skill | Start rating | Current rating | Evidence or example | Next step |
-| --- | --- | --- | --- | --- |
-| Technical skill |  |  |  |  |
-| Communication |  |  |  |  |
-| Teamwork |  |  |  |  |
-| Time management |  |  |  |  |
-| Problem solving |  |  |  |  |
-| Professional conduct |  |  |  |  |
+---
 
-## Feedback log
+## 8. Reflection
+- One thing that went well:
+- One thing to improve:
+- Honest rating of the day (1–5):
 
-| Date | Given by | Feedback received | Action I will take |
-| --- | --- | --- | --- |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+## 9. Plan for Tomorrow
+- [ ] Priority 1
+- [ ] Priority 2
 
-## Monthly or final review
+## 10. References & Artifacts
+- Links (docs, writeups, CVEs, papers):
+- Screenshots / logs: `./assets/YYYY-MM-DD/`
+- Related entries: [Day X](../entries/YYYY-MM-DD.md)
 
-- **Period reviewed:**
-- **Goals achieved (and evidence):**
-- **Goals not yet achieved (and why):**
-- **Top three lessons learned:**
-- **Strengths I have shown:**
-- **Areas to improve:**
-- **Feedback themes from my supervisor:**
-- **Goals for the next period:**
-
-**Overall self-assessment (1 to 5):** ____
-
-**Signatures**
-
-Journal keeper: ____________________  Date: ________
-
-Supervisor / mentor: ____________________  Date: ________
+---
+<sub>⚠️ Sanitize before committing: no real credentials, API keys, private IPs, client data, or flags/spoilers from active competitions.</sub>

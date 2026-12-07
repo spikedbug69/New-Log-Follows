@@ -1,14 +1,8 @@
 
-# Day 7 — Date : 30/09/26
+# Day 1 — Date : 06/12/26
 
 ## What Happened
-Write whatever context is relevant to the day.
-This can include:
-- Personal circumstances affecting the session
-- Why the session was short or long
-- What you were planning to do
-- What changed during the day
-- Anything worth remembering later
+So it's been 2 months since i have written a journol or something due to circumstances and boredome for this thing 
 ---
 
 ## Objective
